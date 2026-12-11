@@ -16,7 +16,7 @@
 
 [![Live Demo](https://img.shields.io/badge/demo-kanadojo.com-blue?style=for-the-badge)](https://kanadojo.com)
 [![DeepWiki](https://img.shields.io/badge/docs-DeepWiki-purple?style=for-the-badge)](https://deepwiki.com/lingdojo/kana-dojo)
-[![License](https://img.shields.io/badge/license-AGPL--v3-blue)](LICENSE.md)
+[![License](https://img.shields.io/badge/license-AGPL--v3-blue)](../../LICENSE.md)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -445,7 +445,7 @@ kanadojo/
 
 ## 🤝 Вклад в проект
 
-Вклады приветствуются! KanaDojo — это проект с открытым исходным кодом, созданный сообществом для сообщества. Смотрите [CONTRIBUTING.md](CONTRIBUTING.md) для подробных инструкций о том, как вносить изменения.
+Вклады приветствуются! KanaDojo — это проект с открытым исходным кодом, созданный сообществом для сообщества. Смотрите [CONTRIBUTING.md](../../CONTRIBUTING.md) для подробных инструкций о том, как вносить изменения.
 
 ### Как внести вклад
 
@@ -467,7 +467,7 @@ kanadojo/
 
 ## 📄 Лицензия
 
-Проект распространяется под лицензией AGPL 3.0 — смотрите файл [LICENSE.md](LICENSE.md) для подробностей.
+Проект распространяется под лицензией AGPL 3.0 — смотрите файл [LICENSE.md](../../LICENSE.md) для подробностей.
 
 <a id="acknowledgments"></a>
 

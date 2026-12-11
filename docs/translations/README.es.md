@@ -11,7 +11,7 @@
 **Una plataforma estética, minimalista y altamente personalizable para dominar el japonés**
 
 [![Live Demo](https://img.shields.io/badge/demo-kanadojo.com-blue?style=for-the-badge)](https://kanadojo.com)
-[![License](https://img.shields.io/badge/license-AGPL--v3-blue)](LICENSE.md)
+[![License](https://img.shields.io/badge/license-AGPL--v3-blue)](../../LICENSE.md)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -464,7 +464,7 @@ Cada modo de juego es una ruta dinámica (`/[contentType]/train/[gameMode]`) que
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia AGPL 3.0 - consulta el archivo [LICENSE.md](LICENSE.md) para más detalles.
+Este proyecto está bajo la Licencia AGPL 3.0 - consulta el archivo [LICENSE.md](../../LICENSE.md) para más detalles.
 
 ---
 

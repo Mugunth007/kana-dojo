@@ -14,7 +14,7 @@
 
 [![Live Demo](https://img.shields.io/badge/demo-kanadojo.com-blue?style=for-the-badge)](https://kanadojo.com)
 [![DeepWiki](https://img.shields.io/badge/docs-DeepWiki-purple?style=for-the-badge)](https://deepwiki.com/lingdojo/kana-dojo)
-[![License](https://img.shields.io/badge/license-AGPL--v3-blue?style=for-the-badge)](LICENSE.md)
+[![License](https://img.shields.io/badge/license-AGPL--v3-blue?style=for-the-badge)](../../LICENSE.md)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -244,7 +244,7 @@ npm run postbuild
 
 Se trovi dei problemi durante lo sviluppo, prova queste soluzioni:
 
-> **📘 Per dettagli, specialmente per problemi su Windows, guarda[Troubleshooting Guide](./TROUBLESHOOTING.md)**
+> **📘 Per dettagli, specialmente per problemi su Windows, guarda[Troubleshooting Guide](../TROUBLESHOOTING.md)**
 
 #### Pulire la Cache di Next.js
 
@@ -468,13 +468,13 @@ Ogni modalità è una route dinamica (`/[contentType]/train/[gameMode]`) che:
 
 ## 🤝 Contribuire
 
-I contributi sono ben accetti. KanaDojo è un progetto open-source costruito dalla community per la community. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) per più dettagli.
+I contributi sono ben accetti. KanaDojo è un progetto open-source costruito dalla community per la community. Consulta [CONTRIBUTING.md](../../CONTRIBUTING.md) per più dettagli.
 
 ### 🌍 Traduzioni
 
 Stiamo lavorando attivamente per rendere KanaDojo disponibile in diverse lingue! Se vuoi contribuire alle traduzioni:
 
-1. **Leggi la guida:** [docs/TRANSLATION_GUIDE.md](docs/TRANSLATION_GUIDE.md)
+1. **Leggi la guida:** [docs/TRANSLATION_GUIDE.md](../TRANSLATION_GUIDE.md)
 2. **Modifica i file JSON in** `core/i18n/locales/{lang}/`
 3. **Valida**: lancia `npm run i18n:validate`
 4. **Manda PR**: Apri una pull request con le tue traduzioni
@@ -562,7 +562,7 @@ Vuoi aiutare KanaDojo ad essere più visibile globalmente?
 
 **Come Aggiungere una Nuova Lingua**:
 
-1. Leggi la guida completa: [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md)
+1. Leggi la guida completa: [docs/ADDING_LANGUAGES.md](../ADDING_LANGUAGES.md)
 2. Crea i file per i metadati: `core/i18n/locales/{locale}/metadata.json`
 3. Traduci tutte le sezioni di metadati (vedi gli esempi per Francese/Tedesco)
 4. Aggiungi la locazione a `core/i18n/routing.ts`
@@ -584,7 +584,7 @@ Vuoi aiutare KanaDojo ad essere più visibile globalmente?
 
 **Performance**: Impatto server developer zero, ~30-60 secondi di build time per lingua
 
-Vedi [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md) per istruzioni complete, pratiche migliori SEO, e risoluzione problemi.
+Vedi [docs/ADDING_LANGUAGES.md](../ADDING_LANGUAGES.md) per istruzioni complete, pratiche migliori SEO, e risoluzione problemi.
 
 ### Come Contribuire
 
@@ -606,7 +606,7 @@ Vedi [docs/ADDING_LANGUAGES.md](docs/ADDING_LANGUAGES.md) per istruzioni complet
 
 ## 📄 Licenza
 
-Il progetto è distribuito sotto licenza AGPL 3.0 - vedi [LICENSE.md](LICENSE.md) per maggiori dettagli.
+Il progetto è distribuito sotto licenza AGPL 3.0 - vedi [LICENSE.md](../../LICENSE.md) per maggiori dettagli.
 
 <a id="acknowledgments"></a>
 

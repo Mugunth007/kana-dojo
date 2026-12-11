@@ -12,7 +12,7 @@
 **منصة جمالية، بسيطة، وقابلة للتخصيص بشكل كبير لإتقان اللغة اليابانية**
 
 [![عرض توضيحي مباشر](https://img.shields.io/badge/demo-kanadojo.com-blue?style=for-the-badge)](https://kanadojo.com)
-[![الترخيص](https://img.shields.io/badge/license-AGPL--v3-blue)](LICENSE.md)
+[![الترخيص](https://img.shields.io/badge/license-AGPL--v3-blue)](../../LICENSE.md)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -438,7 +438,7 @@ kanadojo/
 
 ## 🤝 المساهمة
 
-لمساهمات مرحب بها! KanaDojo هو مشروع مفتوح المصدر يبنيه المجتمع، من أجل المجتمع. اطلع على [CONTRIBUTING.md](CONTRIBUTING.md) للحصول على معلومات مفصلة
+لمساهمات مرحب بها! KanaDojo هو مشروع مفتوح المصدر يبنيه المجتمع، من أجل المجتمع. اطلع على [CONTRIBUTING.md](../../CONTRIBUTING.md) للحصول على معلومات مفصلة
 حول كيفية المساهمة.كيفية المساهمةفرّع المستودع
 
 1. شوكة المستودع

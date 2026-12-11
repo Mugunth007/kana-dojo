@@ -11,7 +11,7 @@
 **जापानी भाषा में महारत हासिल करने के लिए एक सुंदर, न्यूनतम और अत्यधिक अनुकूलन योग्य प्लेटफ़ॉर्म**
 
 [![लाइव डेमो](https://img.shields.io/badge/demo-kanadojo.com-blue?style=for-the-badge)](https://kanadojo.com)
-[![लाइसेंस](https://img.shields.io/badge/license-AGPL--v3-blue)](LICENSE.md)
+[![लाइसेंस](https://img.shields.io/badge/license-AGPL--v3-blue)](../../LICENSE.md)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](ht tps://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -466,7 +466,7 @@ kanadojo/
 
 ## 📄 लाइसेंस
 
-यह प्रोजेक्ट AGPL 3.0 लाइसेंस के अंतर्गत लाइसेंस प्राप्त है - विवरण के लिए [LICENSE.md](LICENSE.md) फ़ाइल देखें।
+यह प्रोजेक्ट AGPL 3.0 लाइसेंस के अंतर्गत लाइसेंस प्राप्त है - विवरण के लिए [LICENSE.md](../../LICENSE.md) फ़ाइल देखें।
 
 ---
 
